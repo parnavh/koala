@@ -1,5 +1,11 @@
 # koala
 
+## 0.7.4
+
+### Patch Changes
+
+- bac65fc: fixed race condition causing voice interruptions
+
 ## 0.7.3
 
 ### Patch Changes
