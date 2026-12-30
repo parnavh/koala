@@ -9,6 +9,7 @@ COPY flake.lock .
 COPY tsconfig.json .
 COPY package.json .
 COPY bun.lock .
+COPY patches/ ./patches/
 COPY prisma/ ./prisma/
 
 RUN nix run .#prod_install

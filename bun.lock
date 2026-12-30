@@ -40,6 +40,9 @@
       },
     },
   },
+  "patchedDependencies": {
+    "@discordjs/voice@0.19.2": "patches/@discordjs%2Fvoice@0.19.2.patch",
+  },
   "packages": {
     "@babel/runtime": ["@babel/runtime@7.26.0", "", { "dependencies": { "regenerator-runtime": "0.14.1" } }, "sha512-FDSOghenHTiToteC/QRlv2q3DhPZ/oOXTBoirfWNx1Cx3TMVcGWQtMMmQcSvb/JjpNeGzx8Pq/b4fKEJuWm1sw=="],
 
